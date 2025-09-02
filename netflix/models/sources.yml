@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: netflix
+    database: movielens
+    schema: raw
+    tables:
+      - name: movies
+        identifier: raw_movies
+      - name: tags
+        identifier: raw_tags
+      - name: scores
+        identifier: raw_scores
